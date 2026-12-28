@@ -6,8 +6,8 @@ title: "שוק (Shuk) — Privacy Policy"
 
 # Privacy Policy — «שוק» (Shuk)
 
-**Last updated and effective:** 22 December 2026  
-**Applies to:** app version 0.2.1 (Google Play closed testing) and later versions until this page changes  
+**Last updated and effective:** 28 December 2026  
+**Applies to:** app version 1.2.0 and later versions until this page changes  
 **App:** «שוק» (Shuk), a math game for children; Android package `io.github.seerq.shuk`  
 **Developer:** SeerQ, an individual developer in Israel  
 **Privacy contact:** [shukgameapp@gmail.com](mailto:shukgameapp@gmail.com)
@@ -33,7 +33,10 @@ So that the child can continue where they left off, the game saves on the device
   sales, upgrades and level changes — each with its date and time. There are no names or device identifiers in it. It is kept only on
   the device; older events are deleted automatically;
 - the language and school grade chosen at the first launch (they can be changed in "For parents") and the settings: volume, calm
-  mode, font size, simplified graphics, the daily time limit and the changes a parent makes to topic levels.
+  mode, font size, simplified graphics, the daily time limit and the changes a parent makes to topic levels;
+- a copy of an erased game — only if a parent has reset the progress: the same progress, daily statistics and settings, without the event
+  log. It is kept for seven days so that the game can be brought back (see "How to delete the data");
+- the time until which the parental gate stays closed: 30 seconds after three wrong answers.
 
 The data stays on the device until you delete it (see below); the daily statistics are kept only for the last 30 days. Android
 backup is turned off for this app, so the saved game is not uploaded to Google's cloud backup and is not copied to a new phone.
@@ -46,7 +49,7 @@ backup is turned off for this app, so the saved game is not uploaded to Google's
 - **export** it to a file: language, grade, level and results in each math topic, daily statistics and the log of game events with
   their times. There are no names or device identifiers in the file. The parent creates it with a button and chooses where to send it;
   it goes only there, and the app or service the parent chooses handles it under its own rules. Please do not send the file to us;
-- **delete** everything (see "How to delete the data").
+- **delete** everything, or bring an erased game back within seven days (see "How to delete the data").
 
 A copy of the exported file may remain in the app's temporary files on the device. Other apps cannot open it by themselves. It is
 deleted when you reset the progress, clear the app's data or cache, or uninstall the app.
@@ -67,8 +70,13 @@ progress file. If you do send the file, we will delete it without using it.
 
 ## How to delete the data
 
-- **In the game:** Settings → For parents → Reset progress. This permanently deletes the progress, daily statistics, event log,
-  settings and the temporary copy of the exported file, and the game starts from the beginning.
+- **In the game:** Settings → For parents → Reset progress. The game starts from the beginning. The event log and the temporary
+  copy of the exported file are permanently deleted at once. The progress, daily statistics and settings of the old game stay as a copy
+  on this device only: for seven days you can bring it back in the same "For parents" section. If you bring it back, the game played
+  until then becomes such a copy for a new seven days. The copy is permanently deleted the first time the game is opened after the seven
+  days; if the game is not opened, the copy stays until then.
+- **At once, with no copy:** in the same place, "Delete now, keep no copy". Everything listed above, including any earlier copy, is
+  permanently deleted immediately. Clearing the app's data or uninstalling the app deletes the copy too.
 - **On the device:** uninstall the app, or open Android Settings → Apps → «שוק» → Storage → Clear data. This permanently deletes
   everything the app keeps on the device, including temporary files. (Menu names differ slightly between phones.)
 
