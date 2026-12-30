@@ -6,8 +6,8 @@ title: "שוק (Shuk) — Privacy Policy"
 
 # Privacy Policy — «שוק» (Shuk)
 
-**Last updated and effective:** 28 December 2026  
-**Applies to:** app version 1.2.0 and later versions until this page changes  
+**Last updated and effective:** 30 December 2026  
+**Applies to:** app version 1.2.1 and later versions until this page changes  
 **App:** «שוק» (Shuk), a math game for children; Android package `io.github.seerq.shuk`  
 **Developer:** SeerQ, an individual developer in Israel  
 **Privacy contact:** [shukgameapp@gmail.com](mailto:shukgameapp@gmail.com)
@@ -34,6 +34,7 @@ So that the child can continue where they left off, the game saves on the device
   the device; older events are deleted automatically;
 - the language and school grade chosen at the first launch (they can be changed in "For parents") and the settings: volume, calm
   mode, font size, simplified graphics, the daily time limit and the changes a parent makes to topic levels;
+- the school year and month by which the game opens topics. It takes them from the date on the device;
 - a copy of an erased game — only if a parent has reset the progress: the same progress, daily statistics and settings, without the event
   log. It is kept for seven days so that the game can be brought back (see "How to delete the data");
 - the time until which the parental gate stays closed: 30 seconds after three wrong answers.
@@ -104,8 +105,13 @@ to use, write to us and we will try to help.
 
 This page describes the version of the app that is published on Google Play. When an update changes what the app stores or does,
 this page is updated before the update is released, with a new date. If ads or in-app purchases are ever added, a new version of
-this policy will be published first, and the update notes ("What's new") will say so. Previous versions are kept in the public
-history of this page and are available on request.
+this policy will be published first, and the update notes ("What's new") will say so.
+
+Previous versions remain publicly available:
+
+- [28 December 2026](https://github.com/SeerQ/shuk-game-policy/blob/a3bcd53b46f168620ab6fc6a448eba399c00ad5b/index.md) — version 1.2.0;
+- [22 December 2026](https://github.com/SeerQ/shuk-game-policy/blob/8a1c450015656caaebb96ab689b5d723e2f15c7e/index.md) — versions 0.2.1–1.1.1;
+- [20 December 2026](https://github.com/SeerQ/shuk-game-policy/blob/f6b21c9f7cbc6c64b64694e639650fa198057e83/index.md) — version 0.2.
 
 ## Languages
 
