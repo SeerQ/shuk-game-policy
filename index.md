@@ -6,8 +6,8 @@ title: "שוק (Shuk) — Privacy Policy"
 
 # Privacy Policy — «שוק» (Shuk)
 
-**Last updated and effective:** 30 December 2026  
-**Applies to:** app version 1.2.1 and later versions until this page changes  
+**Last updated and effective:** 1 January 2027  
+**Applies to:** app version 1.2.2 and later versions until this page changes  
 **App:** «שוק» (Shuk), a math game for children; Android package `io.github.seerq.shuk`  
 **Developer:** SeerQ, an individual developer in Israel  
 **Privacy contact:** [shukgameapp@gmail.com](mailto:shukgameapp@gmail.com)
@@ -37,6 +37,7 @@ So that the child can continue where they left off, the game saves on the device
 - the school year and month by which the game opens topics. It takes them from the date on the device;
 - a copy of an erased game — only if a parent has reset the progress: the same progress, daily statistics and settings, without the event
   log. It is kept for seven days so that the game can be brought back (see "How to delete the data");
+- the parent's PIN — not the code itself but a check string computed from it (a hash), which the game uses to check what is entered;
 - the time until which the parental gate stays closed: 30 seconds after three wrong answers.
 
 The data stays on the device until you delete it (see below); the daily statistics are kept only for the last 30 days. Android
@@ -78,6 +79,8 @@ progress file. If you do send the file, we will delete it without using it.
   days; if the game is not opened, the copy stays until then.
 - **At once, with no copy:** in the same place, "Delete now, keep no copy". Everything listed above, including any earlier copy, is
   permanently deleted immediately. Clearing the app's data or uninstalling the app deletes the copy too.
+- **The PIN** is not deleted by "Reset progress", so that a child cannot get around the gate. You can change it ("Forgot the PIN?") or
+  erase it in the way described below.
 - **On the device:** uninstall the app, or open Android Settings → Apps → «שוק» → Storage → Clear data. This permanently deletes
   everything the app keeps on the device, including temporary files. (Menu names differ slightly between phones.)
 
@@ -109,6 +112,7 @@ this policy will be published first, and the update notes ("What's new") will sa
 
 Previous versions remain publicly available:
 
+- [30 December 2026](https://github.com/SeerQ/shuk-game-policy/blob/ff9362c5c71cb118b9000fb33bd86d7e771dbbeb/index.md) — version 1.2.1;
 - [28 December 2026](https://github.com/SeerQ/shuk-game-policy/blob/a3bcd53b46f168620ab6fc6a448eba399c00ad5b/index.md) — version 1.2.0;
 - [22 December 2026](https://github.com/SeerQ/shuk-game-policy/blob/8a1c450015656caaebb96ab689b5d723e2f15c7e/index.md) — versions 0.2.1–1.1.1;
 - [20 December 2026](https://github.com/SeerQ/shuk-game-policy/blob/f6b21c9f7cbc6c64b64694e639650fa198057e83/index.md) — version 0.2.
